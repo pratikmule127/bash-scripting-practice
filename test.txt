@@ -1,0 +1,5 @@
+Linux
+Ubuntu
+CentOS
+linux
+BASH
